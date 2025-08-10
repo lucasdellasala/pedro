@@ -1,0 +1,21 @@
+{
+  "compilerOptions": {
+    "target": "ES2022",
+    "lib": ["ES2023", "DOM"],
+    "jsx": "preserve",
+    "module": "ESNext",
+    "moduleResolution": "Bundler",
+    "strict": true,
+    "noUncheckedIndexedAccess": true,
+    "noImplicitOverride": true,
+    "noPropertyAccessFromIndexSignature": true,
+    "resolveJsonModule": true,
+    "types": ["@types/node"],
+    "paths": {
+      "@/lib/*": ["lib/*"],
+      "@/game/*": ["lib/game/*"]
+    }
+  },
+  "exclude": ["node_modules"],
+  "include": ["app", "lib", "next-env.d.ts"]
+}
